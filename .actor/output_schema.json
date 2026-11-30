@@ -1,11 +1,11 @@
 {
-  "actorOutputSchemaVersion": 1,
-  "title": "YouTube Transcripts",
-  "properties": {
-    "transcripts": {
-      "type": "string",
-      "title": "Clean Transcripts",
-      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    "actorOutputSchemaVersion": 1,
+    "title": "YouTube transcript tool (switched off)",
+    "properties": {
+        "transcripts": {
+            "type": "string",
+            "title": "Results",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        }
     }
-  }
 }

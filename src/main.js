@@ -8,6 +8,9 @@ import { parseVideoId, getTranscriptForVideo } from './extractor.js';
 
 await Actor.init();
 
+// Switched off on 30 Nov 2026. Do not remove this without a data source that permits the use.
+await Actor.fail("SWITCHED OFF: YouTube's terms restrict automated access without permission. No website is contacted and no results are charged.");
+
 try {
   const input = (await Actor.getInput()) || {};
   const {
